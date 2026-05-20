@@ -1,0 +1,27 @@
+[
+    {
+        "name": "Sony WH-1000XM5",
+        "price": 349.99,
+        "category": "Electronics"
+    },
+    {
+        "name": "Handmade brown leather wallet",
+        "price": 850,
+        "category": "Accessories"
+    },
+    {
+        "name": "Organic green tea powder",
+        "price": null,
+        "category": "Health & Wellness"
+    },
+    {
+        "name": "Apple iPhone 15 Pro Max",
+        "price": 159999,
+        "category": "Premium Smartphone"
+    },
+    {
+        "name": "Vintage wooden chair",
+        "price": 3200,
+        "category": "Home Decor"
+    }
+]
